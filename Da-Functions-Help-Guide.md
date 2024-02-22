@@ -1,1 +1,0 @@
-Deep Explanation About Each Function
