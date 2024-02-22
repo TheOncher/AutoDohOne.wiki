@@ -1,0 +1,1 @@
+Prerequisites - Acquiring Authentication Token
