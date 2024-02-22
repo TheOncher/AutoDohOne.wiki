@@ -1,9 +1,9 @@
 * Prerequisites
-    * Potential Risks
-    * Cloud vs Bare Metal
-    * Acquiring Authentication Token
+    * [Risks and Prior Knowledge]()
+    * [Cloud vs Bare Metal]()
+    * [Acquiring Authentication Token]()
 
 * Documentation
-    * Functions
-    * CLI Arguments
-    * How To Use
+    * [Da Functions]()
+    * [CLI Arguments]()
+    * [Using The Tool]()
