@@ -5,5 +5,5 @@
 
 * Documentation
     * [Da Functions]()
-    * [CLI Arguments]()
+    * [CLI Arguments](https://github.com/TheOncher/AutoDohOne/wiki/Documentation-%E2%80%90-CLI-Arguments)
     * [Using The Tool]()
