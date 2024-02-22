@@ -1,0 +1,1 @@
+Prerequisites - Cloud vs Bare Metal
